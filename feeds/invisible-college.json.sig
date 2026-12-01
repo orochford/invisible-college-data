@@ -1,4 +1,4 @@
 {
   "key_id": "release-2026-12",
-  "signature": "YzTFqLtDRzcVJKH9HJ74K57Cyx9FCp5xkRK/Y499Zrx3rP9W8QWbPUMNLMqdAianaatgSZWXVpR0VjbVr+fPDw=="
+  "signature": "gLGg41n4DrljDIxqI3XYcfDkUGvQIABq2xyitMc19wf1ociv0RMJZVXR23lqCLxN8jW4zjY7eLeSvihqYkBOCQ=="
 }
